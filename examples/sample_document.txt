@@ -1,0 +1,7 @@
+Project: SealShare Demo Document
+Course: Cryptography and Information Security (MKL1304132)
+Institution: Informatics Engineering, University of Mataram
+
+This sample text file demonstrates authenticated hybrid encryption using
+AES-256-GCM, RSA-OAEP-SHA256, RSA-PSS-SHA256, and SHA-256 inside a
+self-describing JSON envelope (.seal.json).

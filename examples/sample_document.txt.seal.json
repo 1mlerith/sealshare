@@ -1,0 +1,20 @@
+{
+  "version": "1.0",
+  "algorithms": {
+    "cipher": "AES-256-GCM",
+    "key_wrap": "RSA-OAEP-SHA256",
+    "signature": "RSA-PSS-SHA256",
+    "hash": "SHA-256"
+  },
+  "header": {
+    "filename": "sample_document.txt",
+    "plaintext_size": 337,
+    "timestamp_utc": "2026-12-20T05:51:02Z",
+    "sender_fingerprint": "890c3abd0071b15658a64b1e596f8c83c467be3d8e5e35abb57ad954da64f420",
+    "recipient_fingerprint": "50c38c0b023a7447dd02057acceb861dafdefe8bdd166f8b166eef6b5fd9bc0c"
+  },
+  "wrapped_key": "g9vF4AF7VM7HUMiTy6PLc4c0qcErCw3tNut89NDTxWXI+6Hz0F6egHPpDcy3+IxBUOki1GnaIhy12xX/GyyjgQ5vVZZIfnTzVSfSxC0zetQk/JMZncxVDZJ71ZNPN3oiUu5/WBR/TzlQ7h2JuMjoEQCQ8A8I0HtDpKKNjAHKZtY4Xo8tDrw5luehUdk5kFi4ryPoQNPMxwSTyfL/U7vUuJO6Wnjpi+C98EWZJ8mc/AYYg3CC3EbVSDwsA2mUjINfzePsiR12xWUnPgr+Y9EOEzngI+wHCF8n25USCCeEX1am5sX+WEe6+4bufdhL4RFoNxufsLTUU7ITGXKFLpIihw==",
+  "nonce": "JBWtmEjPVh0MrIzo",
+  "ciphertext": "yETKiCJMMt02kmItm5fvmhjQs6apEE17RWcV/1xzuKbCue+b36/Ancw/nVqIywbeqDALtL0w4KWQCicH3TBcElEc8JsWRJ+v1YFo4iaLHUmt3HlbPAbNjpgFcFiAmriS1EuuwFXqct7z9/tJfqw1w+3fqsTrMZZaTKKNPn7ykxBo7pl77/IXm+CPb7GDZ/vnPJvCD4c94UpFXHdjZTbf1Ffd/UEdSd3+pjowWLgZ+Vw2hlT/V6oIwTbMIQwIJ66l4TnaDFVubpWYGQjj8SqqPNLP507Sf/J9Xl00TTg1ckpOO4CO+Awky+LoSpfNR3J+Ni60e87zVTvlIc1aLbiJM7fUvFVH/Y8eUAy4B3/YrZhxBMENYjiDL63eeXgLK4K/Eghor59Xgl/mMqGDjkfTF68WXvuUDOsw5J4spZ1RyzseOp6LQoW2ncb4FaPssSZJBr90wJmLedPqa3c5BW823q+m/8GI8jhc8PN54iMCxl3QioRnQBY8DkSqLShRyZHRiA==",
+  "signature": "lMWSbsFhbipXR5s7HiYXzFvZvvbF9wJIbF5F83Xzjm8ORMfGtVNUMpBC4cPUPLZFQt5on7ksYhvTIoI/qZ03Zf/dIoA5fzE1FmUFMXM2lH23dp4L+9tGe3Eyq0gotmm3UsziQbCNnWTktrpRMG5G5RVa5TQ9TSFglnego5mC6SX0zutw3UaZFrx3s5+d9SuBp6eAbb/yza2rOQ5IhMSuXKsn2/jXWSNVIGhO/9Js01qcL143hiRmYivxKXAMefAux4n48Sf746Lkns6hJBsj3V5V8TVQUgLrtoH4hRmqNtbFMJ8vML/lsPt1LpRYo7gJs39oGMTZ2mv8ol20CxOJOQ=="
+}

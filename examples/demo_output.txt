@@ -1,0 +1,50 @@
+=== SealShare End-to-End Demonstration ===
+
+--- 1. Generate Alice's RSA-2048 key pair (temporary demo key) ---
+Exit code: 0
+Generated RSA-2048 key pair for 'alice'
+  Private key : <temp_dir>\keys\alice.priv.pem
+  Public key  : <temp_dir>\keys\alice.pub.pem
+  Fingerprint : 890c3abd0071b15658a64b1e596f8c83c467be3d8e5e35abb57ad954da64f420
+
+--- 2. Generate Bob's RSA-2048 key pair (temporary demo key) ---
+Exit code: 0
+Generated RSA-2048 key pair for 'bob'
+  Private key : <temp_dir>\keys\bob.priv.pem
+  Public key  : <temp_dir>\keys\bob.pub.pem
+  Fingerprint : 50c38c0b023a7447dd02057acceb861dafdefe8bdd166f8b166eef6b5fd9bc0c
+
+--- 3. Alice encrypts and signs sample_document.txt for Bob ---
+Exit code: 0
+Encrypted and signed: sample_document.txt -> .\examples\sample_document.txt.seal.json
+  Plaintext size : 337 bytes
+  Sender FP      : 890c3abd0071b156...
+  Recipient FP   : 50c38c0b023a7447...
+  Timestamp UTC  : 2026-12-20T05:51:02Z
+
+--- 4. Inspect the resulting JSON envelope without private keys ---
+Exit code: 0
+Envelope: .\examples\sample_document.txt.seal.json (NOTE: metadata is UNVERIFIED until decrypted)
+  Version        : 1.0
+  Algorithms     : AES-256-GCM | RSA-OAEP-SHA256 | RSA-PSS-SHA256 | SHA-256
+  Filename       : sample_document.txt
+  Plaintext size : 337 bytes
+  Timestamp UTC  : 2026-12-20T05:51:02Z
+  Sender FP      : 890c3abd0071b15658a64b1e596f8c83c467be3d8e5e35abb57ad954da64f420
+  Recipient FP   : 50c38c0b023a7447dd02057acceb861dafdefe8bdd166f8b166eef6b5fd9bc0c
+  Field sizes    : wrapped_key=256 B, ciphertext+tag=385 B, signature=256 B
+
+--- 5. Bob verifies Alice's signature and decrypts the envelope ---
+Exit code: 0
+Verified and decrypted -> <temp_dir>\recovered_document.txt
+  Original name  : sample_document.txt
+  Plaintext size : 337 bytes
+  Sender FP      : 890c3abd0071b156...
+  Timestamp UTC  : 2026-12-20T05:51:02Z
+
+Byte-for-byte match check: PASS
+
+--- 6. Negative demo: Tampered header filename is rejected ---
+Exit code: 2 (expected 2)
+REJECTED (IntegrityError): RSA-PSS signature verification failed; envelope may be tampered or forged.
+Output file created on failure: False (expected False)
