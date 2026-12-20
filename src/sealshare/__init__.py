@@ -1,0 +1,52 @@
+"""SealShare: Simple authenticated hybrid file encryption tool."""
+
+from .crypto import (
+    AES_KEY_BYTES,
+    DEFAULT_RSA_BITS,
+    ENVELOPE_VERSION,
+    EXPECTED_ALGORITHMS,
+    GCM_NONCE_BYTES,
+    MIN_RSA_BITS,
+    AuthorizationError,
+    IntegrityError,
+    KeyLoadError,
+    SealShareError,
+    decrypt_envelope,
+    decrypt_file,
+    encrypt_bytes,
+    encrypt_file,
+    generate_keypair,
+    inspect_envelope,
+    inspect_file,
+    load_private_key,
+    load_public_key,
+    public_key_fingerprint,
+    save_keypair,
+)
+
+__version__ = "1.0.0"
+
+__all__ = [
+    "__version__",
+    "AES_KEY_BYTES",
+    "DEFAULT_RSA_BITS",
+    "ENVELOPE_VERSION",
+    "EXPECTED_ALGORITHMS",
+    "GCM_NONCE_BYTES",
+    "MIN_RSA_BITS",
+    "SealShareError",
+    "KeyLoadError",
+    "AuthorizationError",
+    "IntegrityError",
+    "generate_keypair",
+    "save_keypair",
+    "load_private_key",
+    "load_public_key",
+    "public_key_fingerprint",
+    "encrypt_bytes",
+    "encrypt_file",
+    "decrypt_envelope",
+    "decrypt_file",
+    "inspect_envelope",
+    "inspect_file",
+]
