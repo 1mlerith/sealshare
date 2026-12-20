@@ -1,0 +1,39 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.9, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Devanantha\AppData\Local\Programs\Python\Python313\python.exe
+cachedir: .pytest_cache
+rootdir: C:\DEVA\COOOOOLLLYEAAAHHH\Semester 5\Cryptograph and Data Security\Project Branch\Project 2\sealshare
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.8.0
+collecting ... collected 27 items
+
+tests/test_cli.py::test_c01_cli_full_workflow PASSED                     [  3%]
+tests/test_cli.py::test_c02_cli_rejects_tampered_envelope PASSED         [  7%]
+tests/test_cli.py::test_c03_cli_rejects_wrong_passphrase PASSED          [ 11%]
+tests/test_functional.py::test_t01_empty_file_roundtrip PASSED           [ 14%]
+tests/test_functional.py::test_t02_utf8_text_roundtrip PASSED            [ 18%]
+tests/test_functional.py::test_t03_binary_payload_roundtrip PASSED       [ 22%]
+tests/test_functional.py::test_t04_probabilistic_encryption PASSED       [ 25%]
+tests/test_functional.py::test_t05_rsa_3072_support PASSED               [ 29%]
+tests/test_functional.py::test_t06_key_persistence_and_fingerprint PASSED [ 33%]
+tests/test_functional.py::test_t07_inspect_envelope_metadata PASSED      [ 37%]
+tests/test_security.py::test_s01_wrong_private_key_passphrase PASSED     [ 40%]
+tests/test_security.py::test_s02_empty_passphrase_rejected PASSED        [ 44%]
+tests/test_security.py::test_s03_unauthorized_recipient_rejected PASSED  [ 48%]
+tests/test_security.py::test_s04_wrong_sender_public_key_rejected PASSED [ 51%]
+tests/test_security.py::test_s05_ciphertext_bit_flip_detected PASSED     [ 55%]
+tests/test_security.py::test_s06_gcm_tag_bit_flip_detected PASSED        [ 59%]
+tests/test_security.py::test_s07_nonce_tampering_detected PASSED         [ 62%]
+tests/test_security.py::test_s08_wrapped_key_tampering_detected PASSED   [ 66%]
+tests/test_security.py::test_s09_signature_tampering_detected PASSED     [ 70%]
+tests/test_security.py::test_s10_header_filename_tampering_detected PASSED [ 74%]
+tests/test_security.py::test_s11_truncated_ciphertext_detected PASSED    [ 77%]
+tests/test_security.py::test_s12_signature_stripping_and_impersonation_blocked PASSED [ 81%]
+tests/test_security.py::test_s13_defense_in_depth_gcm_catches_resigned_tampered_ciphertext PASSED [ 85%]
+tests/test_security.py::test_s14_algorithm_downgrade_rejected PASSED     [ 88%]
+tests/test_security.py::test_s15_weak_rsa_1024_key_rejected PASSED       [ 92%]
+tests/test_security.py::test_s16_malformed_json_and_missing_fields_rejected PASSED [ 96%]
+tests/test_security.py::test_s17_fail_closed_leaves_no_output_file PASSED [100%]
+
+- generated xml file: C:\DEVA\COOOOOLLLYEAAAHHH\Semester 5\Cryptograph and Data Security\Project Branch\Project 2\sealshare\results\junit_report.xml -
+============================= 27 passed in 6.81s ==============================
