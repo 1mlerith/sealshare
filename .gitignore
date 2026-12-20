@@ -1,0 +1,20 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.venv/
+venv/
+
+# Secrets, private keys, and local environment files (NEVER commit)
+.env
+*.priv.pem
+*.key
+*.key.pem
+keys/
+
+# Temporary decrypted test outputs
+*.decrypted
+*.tmp

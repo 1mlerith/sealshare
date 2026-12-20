@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sealshare"
+version = "1.0.0"
+description = "Simple authenticated hybrid file encryption tool (AES-256-GCM, RSA-OAEP, RSA-PSS, SHA-256)."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Made Agastya Devanantha Dharmawan" }]
+dependencies = ["cryptography>=42.0.0"]
+
+[project.scripts]
+sealshare = "sealshare.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
